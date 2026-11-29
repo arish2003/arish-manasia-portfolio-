@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arish-manasia.vercel.app/sitemap.xml
